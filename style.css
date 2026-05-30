@@ -1,0 +1,255 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Playwrite GB J", cursive;
+    background-color: #bbd6f5;
+    margin: 0;
+    padding: 0;
+}
+    .playwrite-gb-s-guides-regular {
+  font-family: "Playwrite GB S Guides", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.playwrite-gb-s-guides-regular-italic {
+  font-family: "Playwrite GB S Guides", cursive;
+  font-weight: 400;
+  font-style: italic;
+}
+
+a {
+    text-decoration: none;
+}
+
+.header {
+    background-color: #9297ff;
+    padding: 14px 5%;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+.logo {
+    color: rgb(27, 2, 74);
+    font-size: 32px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.logo span {
+    color: #bd0527;
+}
+
+.search {
+    flex: 1;
+    min-width: 260px;
+    padding: 10px;
+}
+
+.city {
+    padding: 9px;
+}
+
+.nav {
+    background-color: #007d9c;
+    padding: 12px 5%;
+    text-align: center;
+}
+
+.nav a {
+    color: rgb(93, 242, 173);
+    display: inline-block;
+    margin: 6px 14px;
+}
+
+.nav .highlight {
+    color: #ffcc00;
+}
+
+.offer {
+    background-color: #ff4d6d;
+    color: rgb(222, 27, 27);
+    padding: 8px;
+}
+
+.banner {
+    width: 94%;
+    margin: 20px auto 0;
+    overflow: hidden;
+}
+
+.banner-img {
+    width: 100%;
+    max-width: 1000px;
+    height: 260px;
+    object-fit: cover;
+}
+
+.section {
+    width: 94%;
+    margin: 24px auto;
+    background-color: rgb(189, 169, 249);
+    padding: 18px;
+}
+
+.dark-section {
+    background-color: #2b3149;
+    color: rgb(121, 208, 92);
+}
+
+.section-title {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.cards {
+    display: flex;
+    gap: 80px;
+    flex-wrap: wrap;
+    justify-content: center;
+    text-align: center;
+}
+
+.card {
+    background-color: rgb(137, 58, 111);
+    padding: 12px;
+    width: 220px;
+}
+
+.dark-section .card {
+    background-color: #2b3149;
+}
+
+.card img {
+    width: 100%;
+    height: 310px;
+    border: 2px solid #222;
+    object-fit: cover;
+}
+
+.small-poster {
+    width: 150px;
+    height: 220px;
+    border: 2px solid #222;
+    object-fit: cover;
+    margin: 6px;
+}
+
+button {
+    background-color: #ff4d6d;
+    color: white;
+    border: none;
+    padding: 9px 14px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #e33d5c;
+}
+
+input,
+select,
+textarea {
+    max-width: 100%;
+    padding: 9px;
+    margin-top: 6px;
+}
+
+.form-row {
+    margin-bottom: 14px;
+}
+
+.booking-box {
+    display: flex;
+    gap: 30px;
+    align-items: flex-start;
+}
+
+.booking-form,
+.poster-box {
+    width: 50%;
+}
+
+.poster-box {
+    text-align: center;
+}
+
+.footer {
+    background-color: #333545;
+    color: white;
+    text-align: center;
+    padding: 22px;
+    margin-top: 24px;
+}
+
+.footer a {
+    color: white;
+    display: inline-block;
+    margin: 5px 10px;
+}
+
+@media (max-width: 900px) {
+    .header {
+        justify-content: center;
+    }
+
+    .search {
+        order: 5;
+        width: 100%;
+        flex: none;
+    }
+
+    .booking-box {
+        flex-direction: column;
+    }
+
+    .booking-form,
+    .poster-box {
+        width: 100%;
+    }
+}
+
+@media (max-width: 600px) {
+    .logo {
+        font-size: 26px;
+    }
+
+    .nav a {
+        margin: 5px 8px;
+        font-size: 14px;
+    }
+
+    .banner-img {
+        height: 180px;
+    }
+
+    .section {
+        width: 96%;
+        padding: 14px;
+    }
+
+    .section-title {
+        display: block;
+    }
+
+    .card {
+        width: 100%;
+        max-width: 260px;
+    }
+
+    .card img {
+        height: 340px;
+    }
+
+    button {
+        width: 100%;
+        margin-top: 8px;
+    }
+}

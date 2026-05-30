@@ -4,182 +4,132 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Book Tickets</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playwrite+GB+J:ital,wght@0,100..400;1,100..400&family=Playwrite+GB+S+Guides:ital@0;1&display=swap" rel="stylesheet">
 </head>
 
-<body bgcolor="#f5f5f5">
+<body>
+    <header class="header">
+        <a href="index.html" class="logo">book<span>my</span>show</a>
+        <input class="search" type="text" placeholder="Search for Movies, Events, Plays, Sports and Activities">
+        <select class="city">
+            <option>Mumbai</option>
+            <option>Delhi</option>
+            <option>Lucknow</option>
+            <option>Kanpur</option>
+        </select>
+        <a href="images/signin.html"><button type="button">Sign In</button></a>
+    </header>
 
-    <!-- HEADER -->
-    <table width="100%" bgcolor="#333545" cellpadding="14">
-        <tr>
-            <td width="22%">
-                <a href="index.html">
-                    <font color="#ffffff" size="6"><b>book</b></font><font color="#ff4d6d" size="6"><b>my</b></font><font color="#ffffff" size="6"><b>show</b></font>
-                </a>
-            </td>
-            <td width="48%">
-                <input type="text" placeholder="Search for Movies, Events, Plays, Sports and Activities" size="65">
-            </td>
-            <td align="right">
-                <select>
-                    <option>Mumbai</option>
-                    <option>Delhi</option>
-                    <option>Lucknow</option>
-                    <option>Kanpur</option>
+    <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="index.html#movies">Movies</a>
+        <a href="#">Events</a>
+        <a href="#">Sports</a>
+        <a class="highlight" href="booking.html">Book Tickets</a>
+    </nav>
+
+    <section class="section">
+        <h1>Book Movie Tickets</h1>
+        <p>Select your movie, show date, time, and seats.</p>
+    </section>
+
+    <section class="section booking-box">
+        <form class="booking-form">
+            <h2>Booking Details</h2>
+
+            <div class="form-row">
+                <label>Full Name</label>
+                <br>
+                <input type="text" placeholder="Enter your name" required>
+            </div>
+
+            <div class="form-row">
+                <label>Email</label>
+                <br>
+                <input type="email" placeholder="Enter your email" required>
+            </div>
+
+            <div class="form-row">
+                <label>Mobile Number</label>
+                <br>
+                <input type="tel" placeholder="Enter mobile number" required>
+            </div>
+
+            <div class="form-row">
+                <label>Select Movie</label>
+                <br>
+                <select required>
+                    <option value="">Choose Movie</option>
+                    <option>Chand Mera Dil</option>
+                    <option>The Devil</option>
+                    <option>The Great Superhero</option>
+                    <option>Pati Patni Aur Woh</option>
+                    <option>Dharpakad</option>
                 </select>
-                &nbsp;&nbsp;
-                <a href="signin.html"><button type="button">Sign In</button></a>
-            </td>
-        </tr>
-    </table>
+            </div>
 
-    <!-- NAVBAR -->
-    <table width="100%" bgcolor="#222431" cellpadding="11">
-        <tr align="center">
-            <td><a href="index.html"><font color="#ffffff">Home</font></a></td>
-            <td><a href="index.html"><font color="#ffffff">Movies</font></a></td>
-            <td><a href="index.html"><font color="#ffffff">Events</font></a></td>
-            <td><a href="index.html"><font color="#ffffff">Sports</font></a></td>
-            <td><a href="booking.html"><font color="#ffcc00">Book Tickets</font></a></td>
-        </tr>
-    </table>
+            <div class="form-row">
+                <label>Select Cinema</label>
+                <br>
+                <select required>
+                    <option value="">Choose Cinema</option>
+                    <option>PVR Cinemas</option>
+                    <option>INOX</option>
+                    <option>Cinepolis</option>
+                    <option>Miraj Cinemas</option>
+                </select>
+            </div>
 
-    <br>
+            <div class="form-row">
+                <label>Date</label>
+                <br>
+                <input type="date" required>
+            </div>
 
-    <!-- BOOKING HEADING -->
-    <table width="94%" align="center" cellpadding="18" bgcolor="#ffffff">
-        <tr>
-            <td>
-                <h1>Book Movie Tickets</h1>
-                <p>Select your movie, show date, time, and seats.</p>
-            </td>
-        </tr>
-    </table>
+            <div class="form-row">
+                <label>Show Time</label>
+                <br>
+                <select required>
+                    <option value="">Choose Time</option>
+                    <option>10:00 AM</option>
+                    <option>01:30 PM</option>
+                    <option>05:00 PM</option>
+                    <option>08:30 PM</option>
+                </select>
+            </div>
 
-    <br>
+            <div class="form-row">
+                <label>Seats</label>
+                <br>
+                <input type="number" min="1" max="10" value="1" required>
+            </div>
 
-    <!-- BOOKING FORM -->
-    <table width="94%" align="center" bgcolor="#ffffff" cellpadding="20">
-        <tr>
-            <td width="50%" valign="top">
-                <h2>Booking Details</h2>
-                <form>
-                    <label>Full Name</label>
-                    <br>
-                    <input type="text" placeholder="Enter your name" size="45" required>
-                    <br><br>
+            <div class="form-row">
+                <label>Payment Method</label>
+                <br>
+                <input type="radio" name="payment" required> UPI
+                <input type="radio" name="payment"> Card
+                <input type="radio" name="payment"> Net Banking
+            </div>
 
-                    <label>Email</label>
-                    <br>
-                    <input type="email" placeholder="Enter your email" size="45" required>
-                    <br><br>
+            <button type="submit">Confirm Booking</button>
+            <button type="reset">Clear Form</button>
+        </form>
 
-                    <label>Mobile Number</label>
-                    <br>
-                    <input type="tel" placeholder="Enter mobile number" size="45" required>
-                    <br><br>
+        <div class="poster-box">
+            <h2>Now Booking</h2>
+            <img class="small-poster" src="images/chand_mera.webp" alt="Chand Mera Dil">
+            <img class="small-poster" src="images/the devil.webp" alt="The Devil">
+            <br><br>
+            <img class="small-poster" src="images/the-great.webp" alt="The Great Superhero">
+            <img class="small-poster" src="images/patiPATNIWOHDO.webp" alt="Pati Patni Aur Woh">
+        </div>
+    </section>
 
-                    <label>Select Movie</label>
-                    <br>
-                    <select required>
-                        <option value="">Choose Movie</option>
-                        <option>Chand Mera Dil</option>
-                        <option>The Devil</option>
-                        <option>The Great Superhero</option>
-                        <option>Pati Patni Aur Woh</option>
-                        <option>Dharpakad</option>
-                    </select>
-                    <br><br>
-
-                    <label>Select Cinema</label>
-                    <br>
-                    <select required>
-                        <option value="">Choose Cinema</option>
-                        <option>PVR Cinemas</option>
-                        <option>INOX</option>
-                        <option>Cinepolis</option>
-                        <option>Miraj Cinemas</option>
-                    </select>
-                    <br><br>
-
-                    <label>Date</label>
-                    <br>
-                    <input type="date" required>
-                    <br><br>
-
-                    <label>Show Time</label>
-                    <br>
-                    <select required>
-                        <option value="">Choose Time</option>
-                        <option>10:00 AM</option>
-                        <option>01:30 PM</option>
-                        <option>05:00 PM</option>
-                        <option>08:30 PM</option>
-                    </select>
-                    <br><br>
-
-                    <label>Seats</label>
-                    <br>
-                    <input type="number" min="1" max="10" value="1" required>
-                    <br><br>
-
-                    <label>Payment Method</label>
-                    <br>
-                    <input type="radio" name="payment" required> UPI
-                    <input type="radio" name="payment"> Card
-                    <input type="radio" name="payment"> Net Banking
-                    <br><br>
-
-                    <button type="submit">Confirm Booking</button>
-                    <button type="reset">Clear Form</button>
-                </form>
-            </td>
-
-            <td width="50%" valign="top" align="center">
-                <h2>Now Booking</h2>
-                <table cellpadding="12">
-                    <tr>
-                        <td align="center">
-                            <img src="images/chand_mera.webp" alt="Chand Mera Dil" width="150" height="220" border="2">
-                            <br>
-                            <b>Chand Mera Dil</b>
-                        </td>
-                        <td align="center">
-                            <img src="images/the devil.webp" alt="The Devil" width="150" height="220" border="2">
-                            <br>
-                            <b>The Devil</b>
-                        </td>
-                    </tr>
-                    <tr>
-                        <td align="center">
-                            <img src="images/the-great.webp" alt="The Great Superhero" width="150" height="220" border="2">
-                            <br>
-                            <b>The Great Superhero</b>
-                        </td>
-                        <td align="center">
-                            <img src="images/patiPATNIWOHDO.webp" alt="Pati Patni Aur Woh" width="150" height="220" border="2">
-                            <br>
-                            <b>Pati Patni Aur Woh</b>
-                        </td>
-                    </tr>
-                </table>
-            </td>
-        </tr>
-    </table>
-
-    <br>
-
-    <!-- FOOTER -->
-    <footer>
-        <table width="100%" bgcolor="#333545" cellpadding="20">
-            <tr align="center">
-                <td>
-                    <font color="#ffffff">2026 BookMyShow Clone</font>
-                    <br><br>
-                    <a href="index.html"><font color="#ffffff">Back to Home</font></a>
-                </td>
-            </tr>
-        </table>
+    <footer class="footer">
+        <p>2026 BookMyShow Clone</p>
+        <a href="index.html">Back to Home</a>
     </footer>
-
 </body>
 </html>

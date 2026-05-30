@@ -4,251 +4,170 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>BookMyShow Clone</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.comc/css2?family=Playwrite+GB+J:ital,wght@0,100..400;1,100..400&family=Playwrite+GB+S+Guides:ital@0;1&display=swap" rel="stylesheet">
+
 </head>
 
-<body bgcolor="#f5f5f5">
-    <!-- HEADER -->
-    <table width="100%" bgcolor="#333545" cellpadding="14">
-        <tr>
-            <td width="22%">
-                <font color="#ffffff" size="6"><b>book</b></font><font color="#ff4d6d" size="6"><b>my</b></font><font color="#ffffff" size="6"><b>show</b></font>
-            </td>
-            <td width="48%">
-                <input type="text" placeholder="Search for Movies, Events, Plays, Sports and Activities" size="65">
-            </td>
-            <td align="right">
-                <select>
-                    <option>Mumbai</option>
-                    <option>Delhi</option>
-                    <option>Lucknow</option>
-                    <option>Kanpur</option>
-                </select>
-                &nbsp;&nbsp;
-                <a href="signin.html"><button type="button">Sign In</button></a>
-            </td>
-        </tr>
-    </table>
+<body>
+    <header class="header">
+        <a href="index.html" class="logo">book<span>my</span>show</a>
+        <input class="search" type="text" placeholder="Search for Movies, Events, Plays, Sports and Activities">
+        <select class="city">
+            <option>Mumbai</option>
+            <option>Delhi</option>
+            <option>Lucknow</option>
+            <option>Kanpur</option>
+        </select>
+        <a href="images/signin.html"><button type="button">Sign In</button></a>
+    </header>
 
-    <!-- NAVBAR -->
-    <table width="100%" bgcolor="#222431" cellpadding="11">
-        <tr align="center">
-            <td><a href="#"><font color="#ffffff">Movies</font></a></td>
-            <td><a href="#"><font color="#ffffff">Stream</font></a></td>
-            <td><a href="#"><font color="#ffffff">Events</font></a></td>
-            <td><a href="#"><font color="#ffffff">Plays</font></a></td>
-            <td><a href="#"><font color="#ffffff">Sports</font></a></td>
-            <td><a href="#"><font color="#ffcc00">Offers</font></a></td>
-            <td><a href="#"><font color="#ffcc00">Gift Cards</font></a></td>
-        </tr>
-    </table>
+    <nav class="nav">
+        <a href="#movies">Movies</a>
+        <a href="#">Stream</a>
+        <a href="#">Events</a>
+        <a href="#">Plays</a>
+        <a href="#">Sports</a>
+        <a class="highlight" href="#">Offers</a>
+        <a class="highlight" href="#">Gift Cards</a>
+    </nav>
 
-    <marquee behavior="alternate" bgcolor="#ff4d6d" scrollamount="7">
-        <font color="#ffffff">50% OFF on First Booking | IPL Tickets Live | New Movies Released Friday</font>
+    <marquee class="offer" behavior="alternate" scrollamount="7">
+        50% OFF on First Booking | IPL Tickets Live | New Movies Released Friday
     </marquee>
 
-    <br>
-
-    <!-- BANNER -->
-    <center>
+    <section class="banner">
         <marquee behavior="alternate" direction="left" scrollamount="8">
-            <img src="images/mario.avif" alt="Mario movie banner" width="1000" height="260">
-            <img src="images/onelife.avif" alt="One Life movie banner" width="1000" height="260">
-            <img src="images/sardar.avif" alt="Sardar movie banner" width="1000" height="260">
+            <img class="banner-img" src="images/mario.avif" alt="Mario movie banner">
+            <img class="banner-img" src="images/onelife.avif" alt="One Life movie banner">
+            <img class="banner-img" src="images/sardar.avif" alt="Sardar movie banner">
         </marquee>
-    </center>
+    </section>
 
-    <br>
+    <section class="section" id="movies">
+        <div class="section-title">
+            <h1>Recommended Movies</h1>
+            <a href="#">See All &gt;</a>
+        </div>
 
-    <!-- RECOMMENDED MOVIES HEADING -->
-    <table width="94%" align="center" cellpadding="10" bgcolor="#ffffff">
-        <tr>
-            <td>
-                <h1>Recommended Movies</h1>
-            </td>
-            <td align="right">
-                <a href="#"><font color="#ff4d6d"><b>See All &gt;</b></font></a>
-            </td>
-        </tr>
-    </table>
+        <div class="cards">
+            <div class="card">
+                <img src="images/chand_mera.webp" alt="Chand Mera Dil">
+                <h3>Chand Mera Dil</h3>
+                <p>Romance</p>
+                <a href="booking.html"><button type="button">Book Tickets</button></a>
+            </div>
 
-    <br>
+            <div class="card">
+                <img src="images/the devil.webp" alt="The Devil">
+                <h3>The Devil</h3>
+                <p>Thriller</p>
+                <a href="booking.html"><button type="button">Book Tickets</button></a>
+            </div>
 
-    <!-- RECOMMENDED MOVIES -->
-    <marquee behavior="alternate" direction="left" scrollamount="7">
-        <table cellpadding="18">
-            <tr valign="top">
-                <td bgcolor="#ffffff" align="center">
-                    <a href="#" title="Chand Mera Dil - Romance">
-                        <img src="images/chand_mera.webp" alt="Chand Mera Dil" width="220" height="320" border="2">
-                    </a>
-                    <br>
-                    <h3>Chand Mera Dil</h3>
-                    <p>Romance</p>
-                    <a href="booking.html"><button type="button">Book Tickets</button></a>
-                </td>
-                <td bgcolor="#ffffff" align="center">
-                    <a href="#" title="The Devil - Thriller">
-                        <img src="images/the devil.webp" alt="The Devil" width="220" height="320" border="2">
-                    </a>
-                    <br>
-                    <h3>The Devil</h3>
-                    <p>Thriller</p>
-                    <a href="booking.html"><button type="button">Book Tickets</button></a>
-                </td>
-                <td bgcolor="#ffffff" align="center">
-                    <a href="#" title="The Great Superhero - Comedy">
-                        <img src="images/the-great.webp" alt="The Great Superhero" width="220" height="320" border="2">
-                    </a>
-                    <br>
-                    <h3>The Great Superhero</h3>
-                    <p>Comedy</p>
-                    <a href="booking.html"><button type="button">Book Tickets</button></a>
-                </td>
-                <td bgcolor="#ffffff" align="center">
-                    <a href="#" title="Pati Patni Aur Woh - Comedy">
-                        <img src="images/patiPATNIWOHDO.webp" alt="Pati Patni Aur Woh" width="220" height="320" border="2">
-                    </a>
-                    <br>
-                    <h3>Pati Patni Aur Woh</h3>
-                    <p>Comedy</p>
-                    <a href="booking.html"><button type="button">Book Tickets</button></a>
-                </td>
+            <div class="card">
+                <img src="images/the-great.webp" alt="The Great Superhero">
+                <h3>The Great Superhero</h3>
+                <p>Comedy</p>
+                <a href="booking.html"><button type="button">Book Tickets</button></a>
+            </div>
 
-                <td bgcolor="#ffffff" align="center">
-                    <a href="#" title="Dharmakad - Comedy">
-                        <img src="images/dharpakad.webp" alt="Dharpakad" width="220" height="320" border="2">
-                    </a>
-                    <br>
-                    <h3>Dharpakad</h3>
-                    <p>Comedy</p>
-                    <a href="booking.html"><button type="button">Book Tickets</button></a>
-                </td>
-            </tr>
-        </table>
-    </marquee>
+            <div class="card">
+                <img src="images/patiPATNIWOHDO.webp" alt="Pati Patni Aur Woh">
+                <h3>Pati Patni Aur Woh</h3>
+                <p>Comedy</p>
+                <a href="booking.html"><button type="button">Book Tickets</button></a>
+            </div>
 
-    <br><br>
+            <div class="card">
+                <img src="images/dharpakad.webp" alt="Dharpakad">
+                <h3>Dharpakad</h3>
+                <p>Comedy</p>
+                <a href="booking.html"><button type="button">Book Tickets</button></a>
+            </div>
+        </div>
+    </section>
 
-    <!-- PREMIERE -->
-    <table width="94%" align="center" cellpadding="16" bgcolor="#2b3149">
-        <tr>
-            <td>
-                <font color="#ffffff" size="5"><b>Premiere</b></font>
-                <br>
-                <font color="#d6d6d6">Brand new releases every week</font>
-            </td>
-            <td align="right">
-                <button type="button">Explore Now</button>
-            </td>
-        </tr>
-    </table>
+    <section class="section dark-section">
+        <div class="section-title">
+            <div>
+                <h1>Premiere</h1>
+                <p>Brand new releases every week</p>
+            </div>
+            <button type="button">Explore Now</button>
+        </div>
 
-    <table width="94%" align="center" bgcolor="#2b3149" cellpadding="18">
-        <tr align="center">
-            <td>
-                <a href="#" title="Andhela">
-                    <img src="premire/andhela.webp" alt="Andhela" width="220" height="320" border="2">
-                </a>
-                <br>
-                <font color="#ffffff"><b>Andhela</b></font>
-            </td>
-            <td>
-                <a href="#" title="Die Drei">
-                    <img src="premire/die_drei.webp" alt="Die Drei" width="220" height="320" border="2">
-                </a>
-                <br>
-                <font color="#ffffff"><b>Die Drei</b></font>
-            </td>
-            <td>
-                <a href="#" title="Lee Cronin's">
-                    <img src="premire/LeeCronins's.webp" alt="Lee Cronin's" width="220" height="320" border="2">
-                </a>
-                <br>
-                <font color="#ffffff"><b>Lee Cronin's</b></font>
-            </td>
-            <td>
-                <a href="#" title="Once Open">
-                    <img src="premire/once_open.webp" alt="Once Open" width="220" height="320" border="2">
-                </a>
-                <br>
-                <font color="#ffffff"><b>Once Open</b></font>
-            </td>
-        </tr>
-    </table>
+        <div class="cards">
+            <div class="card">
+                <img src="premire/andhela.webp" alt="Andhela">
+                <h3>Andhela</h3>
+            </div>
 
-    <br>
+            <div class="card">
+                <img src="premire/die_drei.webp" alt="Die Drei">
+                <h3>Die Drei</h3>
+            </div>
 
-    <!-- UPCOMING MOVIES -->
-    <table width="94%" align="center" bgcolor="#ffffff" cellpadding="18">
-        <tr>
-            <td colspan="3">
-                <h1>Coming Soon</h1>
-            </td>
-        </tr>
-        <tr align="center">
-            <td>
-                <img src="images/Kabanda.webp" alt="Kabanda" width="220" height="320">
+            <div class="card">
+                <img src="premire/LeeCronins's.webp" alt="Lee Cronin's">
+                <h3>Lee Cronin's</h3>
+            </div>
+
+            <div class="card">
+                <img src="premire/once_open.webp" alt="Once Open">
+                <h3>Once Open</h3>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <h1>Coming Soon</h1>
+        <div class="cards">
+            <div class="card">
+                <img src="images/Kabanda.webp" alt="Kabanda">
                 <h3>Kabanda</h3>
                 <p>Release: June 2026</p>
-            </td>
-            <td>
-                <img src="images/krishna_part1.webp" alt="Krishna Part 1" width="220" height="320">
+            </div>
+
+            <div class="card">
+                <img src="images/krishna_part1.webp" alt="Krishna Part 1">
                 <h3>Krishna Part 1</h3>
                 <p>Release: July 2026</p>
-            </td>
-            <td>
-                <img src="images/ReturnJUngle.webp" alt="Return Jungle" width="220" height="320">
+            </div>
+
+            <div class="card">
+                <img src="images/ReturnJUngle.webp" alt="Return Jungle">
                 <h3>Return Jungle</h3>
                 <p>Release: August 2026</p>
-            </td>
-        </tr>
-    </table>
+            </div>
+        </div>
+    </section>
 
-    <br><br>
-
-    <!-- EVENTS -->
-    <table width="94%" align="center" cellpadding="14" bgcolor="#ffffff">
-        <tr align="center">
-            <td>
-                <font size="5"><b>Live Events</b></font>
+    <section class="section">
+        <div class="cards">
+            <div class="card">
+                <h2>Live Events</h2>
                 <p>Comedy Shows | Music Concerts | Theatre</p>
-            </td>
-            <td>
-                <font size="5"><b>Sports</b></font>
-                <p>Cricket | Football | Running</p>
-            </td>
-            <td>
-                <font size="5"><b>Offers</b></font>
-                <p>Cashback | Coupons | Bank Deals</p>
-            </td>
-        </tr>
-    </table>
-    <br>
-    <!-- SUBSCRIBE -->
-    <center>
-        <h2>Subscribe For Latest Updates</h2>
-        <input type="email" placeholder="Enter your email" size="40">
-        <button type="button">Subscribe</button>
-    </center>
-    <br><br>
-    <!-- FOOTER -->
-    <footer>
-        <table width="100%" bgcolor="#333545" cellpadding="20">
-            <tr align="center">
-                <td>
-                    <font color="#ffffff">2026 BookMyShow Clone</font>
-                    <br><br>
-                    <font color="#bbbbbb">Movies | Events | Plays | Sports | Activities</font>
-                    <br><br>
-                    <a href="#"><font color="#ffffff">Instagram</font></a>
-                    &nbsp;&nbsp;
-                    <a href="#"><font color="#ffffff">Facebook</font></a>
-                    &nbsp;&nbsp;
-                    <a href="#"><font color="#ffffff">YouTube</font></a>
-                </td>
-            </tr>
-        </table>
-    </footer>
+            </div>
 
+            <div class="card">
+                <h2>Sports</h2>
+                <p>Cricket | Football | Running</p>
+            </div>
+
+            <div class="card">
+                <h2>Offers</h2>
+                <p>Cashback | Coupons | Bank Deals</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p>2026 BookMyShow Clone</p>
+        <p>Movies | Events | Plays | Sports | Activities</p>
+        <a href="#">Instagram</a>
+        <a href="#">Facebook</a>
+        <a href="#">YouTube</a>
+    </footer>
 </body>
 </html>
